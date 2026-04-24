@@ -23,6 +23,9 @@ dev = [
     "ruff>=0.0.285",
 ]
 
+[project.scripts]
+synthia = "synthia.main:main"
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 python_files = ["test_*.py"]
@@ -36,3 +39,8 @@ target-version = ['py311']
 [tool.ruff]
 line-length = 100
 target-version = "py311"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]
